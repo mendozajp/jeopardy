@@ -1,1 +1,1 @@
-# jeopordy
+Start of the jeopardy project
